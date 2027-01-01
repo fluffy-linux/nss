@@ -38,6 +38,7 @@
 #include "pk11table.h"
 #include "sftkdbt.h"
 #include "sdb.h"
+#include "sdbattrs.h"
 #include "secoid.h"
 
 #include "plgetopt.h"
@@ -67,12 +68,6 @@ Usage()
 }
 #define SFTK_KEYDB_TYPE 0x40000000
 #define SFTK_TOKEN_TYPE 0x80000000
-
-/*
- * known attributes
- */
-extern const CK_ATTRIBUTE_TYPE sftkdb_known_attributes[];
-extern size_t sftkdb_known_attributes_size;
 
 PRBool
 isULONGAttribute(CK_ATTRIBUTE_TYPE type)

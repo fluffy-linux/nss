@@ -22,6 +22,7 @@
 #include "pkcs11t.h"
 #include "pkcs11i.h"
 #include "sdb.h"
+#include "sdbattrs.h"
 #include "prprf.h"
 #include "pratom.h"
 #include "lgglue.h"

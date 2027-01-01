@@ -5,8 +5,9 @@
 CORE_DEPTH = ../..
 
 MODULE = nss
+DIRS = sqldb
 ifndef NSS_DISABLE_DBM
-DIRS = legacydb
+DIRS += legacydb
 endif
 
 LIBRARY_NAME = softokn
@@ -30,6 +31,7 @@ PRIVATE_EXPORTS = \
 	softoknt.h \
 	softkver.h \
 	sdb.h \
+	sdbattrs.h \
 	sftkdbt.h \
 	$(NULL)
 
@@ -45,7 +47,7 @@ CSRCS = \
 	pkcs11.c   \
 	pkcs11c.c  \
 	pkcs11u.c  \
-	sdb.c  \
+	sdbload.c  \
 	sftkdb.c  \
 	sftkdhverify.c  \
 	sftkhmac.c  \

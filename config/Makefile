@@ -22,9 +22,7 @@ export:
 	    -e "s,@NSS_MINOR_VERSION@,$(NSS_MINOR_VERSION)," \
 	    -e "s,@NSS_PATCH_VERSION@,$(NSS_PATCH_VERSION)," \
 	    -e "s,@NSS_NSPR_MINIMUM@,$(NSS_NSPR_MINIMUM)," \
-	    nss.pc.in > nss.pc
-	chmod 0644 nss.pc
-	ln -sf ../../../../nss/config/nss.pc $(DIST)/lib/pkgconfig
+	    nss.pc.in > $(DIST)/lib/pkgconfig/nss.pc
 
 	# Create the nss-config script
 	mkdir -p $(DIST)/bin
@@ -32,9 +30,8 @@ export:
 	    -e "s,@NSS_MAJOR_VERSION@,$(NSS_MAJOR_VERSION)," \
 	    -e "s,@NSS_MINOR_VERSION@,$(NSS_MINOR_VERSION)," \
 	    -e "s,@NSS_PATCH_VERSION@,$(NSS_PATCH_VERSION)," \
-	    nss-config.in > nss-config
-	chmod 0755 nss-config
-	ln -sf ../../../nss/config/nss-config $(DIST)/bin
+	    nss-config.in > $(DIST)/bin/nss-config
+	chmod 0755 $(DIST)/bin/nss-config
 
 libs:
 
